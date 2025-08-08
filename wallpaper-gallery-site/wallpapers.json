@@ -1,0 +1,29 @@
+[
+  {
+    "id": "wp1",
+    "title": {
+      "en": "Fresh & Clean",
+      "zh": "清新简洁",
+      "ja": "フレッシュ＆クリーン"
+    },
+    "src": "images/wallpaper-1.png"
+  },
+  {
+    "id": "wp2",
+    "title": {
+      "en": "Nature Vibe",
+      "zh": "自然氛围",
+      "ja": "ネイチャー感"
+    },
+    "src": "images/wallpaper-2.png"
+  },
+  {
+    "id": "wp3",
+    "title": {
+      "en": "Vivid Pop",
+      "zh": "活力色块",
+      "ja": "ビビッドポップ"
+    },
+    "src": "images/wallpaper-3.png"
+  }
+]

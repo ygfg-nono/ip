@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wallpaper Gallery</title>
+    <meta name="description" content="A mobile wallpaper download gallery with one-click downloads and multi-language support." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>🖼️</text></svg>">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="container">
+      <nav class="topbar">
+        <div class="brand">WALLPAPER</div>
+        <div class="lang">
+          <button data-lang="en" class="lang-btn">EN</button>
+          <button data-lang="zh" class="lang-btn">中文</button>
+          <button data-lang="ja" class="lang-btn">日本語</button>
+        </div>
+      </nav>
+      <section class="hero">
+        <h1 id="t-title">Mobile Wallpaper Free Download</h1>
+        <p id="t-sub">A simple gallery for quick preview and one-click downloads.</p>
+      </section>
+    </header>
+
+    <main class="container">
+      <h2 id="t-featured" class="section-title">Featured Mobile Wallpapers</h2>
+      <div id="gallery" class="grid"></div>
+    </main>
+
+    <footer class="container footer">
+      <small id="t-footer">© 2025 Wallpaper Gallery. A tiny demo for multi-language wallpaper downloads.</small>
+    </footer>
+
+    <template id="card-tpl">
+      <article class="card">
+        <img class="thumb" alt="Wallpaper" />
+        <div class="card-body">
+          <h3 class="card-title"></h3>
+          <a class="btn" download>Download</a>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
